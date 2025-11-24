@@ -1,0 +1,106 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #f2f4f7;
+    width: 100vw;
+    height: 100vh;
+    position: relative;
+}
+
+.para{
+    margin-left: auto;
+    padding: 200px 190px;
+    font-size: 30px;
+    
+}
+
+.para h1{
+    color: #1877f2;
+}
+
+.login-form{
+    position: absolute;
+    top: 70%;
+    left: 55%;
+    transform: translate(-5%,-80%);
+    width: 400px;
+    height: 350px;
+    background-color: #ffffff;
+    border: 1px solid #c9c6c6;
+    border-radius: 10px;
+    padding: 20px 40px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+}
+
+.login-form input{
+    padding: 16px 18px;
+    width: 100%;
+    font-size: 18px;
+    border-radius: 4px;
+    border: 1px solid #dddfe2;
+    color: #1d2129;
+    margin-bottom: 14px;
+}
+
+.login-form input:focus{
+    outline: 1px solid #0866ff;
+}
+
+.login-btn{
+    width: 100%;
+    padding: 14px 0;
+    background-color: #0866ff;
+    border: none;
+    border-radius: 6px;
+    font-size: 18px;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s ease-in-out;
+    margin-bottom: 14px;
+}
+
+.login-btn:hover{
+    background-color: #1877f2;
+}
+
+.forget-pass{
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    color: #0866ff;;
+    transition: 0.3s ease-in-out;
+}
+
+.forget-pass:hover{
+    text-decoration: underline;
+    
+}
+
+hr{
+    border: 1px solid #dddfe2;
+}
+
+.create-btn{
+    background-color: #00a400;
+    transition: 0.3s ease-in-out;
+    padding: 10px 20px;
+    font-size: 18px;
+    color: white;
+    font-weight: bold;
+    border: none;
+    display: block;
+    margin: auto;
+    border-radius: 6px;
+}
+
+.create-btn:hover{
+    background-color: #36a420;
+}
+
+.dawon{
+    padding: 5px 500px;
+}
